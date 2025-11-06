@@ -28,32 +28,32 @@
 
 | 문서                                  | 설명                               |
 | ------------------------------------- | ---------------------------------- |
-| [Getting Started](getting-started.md) | 설치 방법, 첫 코드 작성, 기본 예제 |
+| [Getting Started](https://github.com/mindaaaa/mint/wiki/Getting-Started) | 설치 방법, 첫 코드 작성, 기본 예제 |
 
 ### 언어 가이드
 
 | 문서                                 | 설명                                            |
 | ------------------------------------ | ----------------------------------------------- |
-| [Language Guide](langauage-guide.md) | 키워드 정의, 문법 가이드, Cheatsheet, 예제 모음 |
+| [Language Guide](https://github.com/mindaaaa/mint/wiki/%EC%96%B8%EC%96%B4-%EA%B0%80%EC%9D%B4%EB%93%9C) | 키워드 정의, 문법 가이드, Cheatsheet, 예제 모음 |
 
 ### 철학
 
 | 문서                        | 설명                                |
 | --------------------------- | ----------------------------------- |
-| [Philosophy](philosophy.md) | MINT의 철학, 디자인 원칙, 언어 철학 |
+| [Philosophy](https://github.com/mindaaaa/mint/wiki/%EC%96%B8%EC%96%B4-%EC%B2%A0%ED%95%99) | MINT의 철학, 디자인 원칙, 언어 철학 |
 
 ### 실험적 기능
 
 | 문서          | 설명                                     |
 | ------------- | ---------------------------------------- |
-| [Lab](lab.md) | 실험적 기능, 향후 계획, Season 0.2+ 후보 |
+| [Lab](https://github.com/mindaaaa/mint/wiki/Lab) | 실험적 기능, 향후 계획, Season 0.2+ 후보 |
 
 ### 개발
 
 | 문서                          | 설명                                                  |
 | ----------------------------- | ----------------------------------------------------- |
-| [Development](development.md) | 기술 스택, 개발 진행 상황, 아키텍처 설계, 기여 가이드 |
-| [Dev Log](dev-log.md)         | 개발 과정 기록, 시도한 것들, 학습한 점                |
+| [Development](https://github.com/mindaaaa/mint/wiki/Development) | 기술 스택, 개발 진행 상황, 아키텍처 설계, 기여 가이드 |
+| [Dev Log](https://github.com/mindaaaa/mint/wiki/Dev-Log)         | 개발 과정 기록, 시도한 것들, 학습한 점                |
 
 ---
 
@@ -61,15 +61,15 @@
 
 ### MINT가 처음이신가요?
 
-1. **[Getting Started](getting-started.md)** - 설치부터 첫 코드까지
-2. **[Language Guide](langauage-guide.md)** - 문법 학습
-3. **[Philosophy](philosophy.md)** - MINT의 철학 이해
+1. **[Getting Started](https://github.com/mindaaaa/mint/wiki/Getting-Started)** - 설치부터 첫 코드까지
+2. **[Language Guide](https://github.com/mindaaaa/mint/wiki/%EC%96%B8%EC%96%B4-%EA%B0%80%EC%9D%B4%EB%93%9C)** - 문법 학습
+3. **[Philosophy](https://github.com/mindaaaa/mint/wiki/%EC%96%B8%EC%96%B4-%EC%B2%A0%ED%95%99)** - MINT의 철학 이해
 
 ### 개발에 참여하고 싶으신가요?
 
-1. **[Development](development.md)** - 개발 환경 설정
-2. **[Dev Log](dev-log.md)** - 개발 과정 확인
-3. **[Lab](lab.md)** - 실험적 기능 탐색
+1. **[Development](https://github.com/mindaaaa/mint/wiki/Development)** - 개발 환경 설정
+2. **[Dev Log](https://github.com/mindaaaa/mint/wiki/Dev-Log)** - 개발 과정 확인
+3. **[Lab](https://github.com/mindaaaa/mint/wiki/Lab)** - 실험적 기능 탐색
 
 ---
 
@@ -84,7 +84,7 @@
 - [ ] Parser 구현
 - [ ] Interpreter 구현
 
-더 자세한 진행 상황은 [Development](development.md)를 참고하세요.
+더 자세한 진행 상황은 [Development](https://github.com/mindaaaa/mint/wiki/Development)를 참고하세요.
 
 ---
 
@@ -92,15 +92,15 @@
 
 ### 필수 읽기
 
-- **[Philosophy](philosophy.md)** - MINT의 철학과 디자인 원칙
-- **[Language Guide](langauage-guide.md)** - 문법 가이드 및 예제
+- **[Philosophy](https://github.com/mindaaaa/mint/wiki/%EC%96%B8%EC%96%B4-%EC%B2%A0%ED%95%99)** - MINT의 철학과 디자인 원칙
+- **[Language Guide](https://github.com/mindaaaa/mint/wiki/%EC%96%B8%EC%96%B4-%EA%B0%80%EC%9D%B4%EB%93%9C)** - 문법 가이드 및 예제
 
 ### 참고 문서
 
-- **[Getting Started](getting-started.md)** - 설치 및 첫 코드
-- **[Development](development.md)** - 개발 관련 정보
-- **[Dev Log](dev-log.md)** - 개발 과정 기록
-- **[Lab](lab.md)** - 실험적 기능
+- **[Getting Started](https://github.com/mindaaaa/mint/wiki/Getting-Started)** - 설치 및 첫 코드
+- **[Development](https://github.com/mindaaaa/mint/wiki/Development)** - 개발 관련 정보
+- **[Dev Log](https://github.com/mindaaaa/mint/wiki/Dev-Log)** - 개발 과정 기록
+- **[Lab](https://github.com/mindaaaa/mint/wiki/Lab)** - 실험적 기능
 
 ---
 
