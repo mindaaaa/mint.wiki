@@ -79,7 +79,7 @@
    ```
 
 > [!TIP] 
-> `sparkle`는 mint의 기본 키워드입니다. <br>더 많은 키워드와 문법은 [언어 가이드]()를 참고하세요.
+> `sparkle`는 mint의 기본 키워드입니다. <br>더 많은 키워드와 문법은 [언어 가이드](https://github.com/mindaaaa/mint/wiki/%EC%96%B8%EC%96%B4-%EA%B0%80%EC%9D%B4%EB%93%9C)를 참고하세요.
 
 ---
 
@@ -294,7 +294,7 @@ sparkle repeatTimes("gentle breeze", 2)
 
 3. **문법 가이드**  
 
-   더 자세한 키워드와 문법은 [언어 가이드]()에서 확인할 수 있습니다.
+   더 자세한 키워드와 문법은 [언어 가이드](https://github.com/mindaaaa/mint/wiki/%EC%96%B8%EC%96%B4-%EA%B0%80%EC%9D%B4%EB%93%9C)에서 확인할 수 있습니다.
 
 
 4. **테스트 실행**  
