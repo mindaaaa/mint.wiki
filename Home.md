@@ -80,9 +80,9 @@
 
 - [x] 언어 철학 및 키워드 설계
 - [x] 기본 문법 정립
-- [ ] Lexer 구현
-- [ ] Parser 구현
-- [ ] Interpreter 구현
+- [x] Lexer 구현
+- [x] Parser 구현
+- [x] Interpreter 구현
 
 더 자세한 진행 상황은 [Development](https://github.com/mindaaaa/mint/wiki/Development)를 참고하세요.
 
@@ -117,4 +117,4 @@ Made with 🌼 by [@mindaaaa](https://github.com/mindaaaa)
 
 ---
 
-_마지막 업데이트: 2025-11-06_
+_마지막 업데이트: 2025-11-12_
