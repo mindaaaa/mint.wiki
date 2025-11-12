@@ -94,7 +94,7 @@
 | `examples/errors.mint`      | 에러 시나리오 | `npx mint run examples/errors.mint`      |
 
 > [!NOTE]
-> 에러 메시지 해석은 [에러 핸들링]()을 참고하세요.
+> 에러 메시지 해석은 [에러 이해하기](https://github.com/mindaaaa/mint/wiki/%EC%97%90%EB%9F%AC-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0)을 참고하세요.
 
 ### 테스트 실행
 
@@ -285,7 +285,7 @@ sparkle repeatTimes("gentle breeze", 2)
 
 2. **에러 체험**  
 
-   의도적으로 에러를 발생시켜 메시지를 확인해보세요! 에러 메시지 해석은 [에러 메시지 핸들링]()를 참고하세요.
+   의도적으로 에러를 발생시켜 메시지를 확인해보세요! 에러 메시지 해석은 [에러 이해하기](https://github.com/mindaaaa/mint/wiki/%EC%97%90%EB%9F%AC-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0)를 참고하세요.
 
 
    ```bash
