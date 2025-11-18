@@ -1,4 +1,4 @@
-```js
+```ts
 import { ComponentType } from 'react';
 import { useWindowStore } from '@/store/windowStore';
 import { WindowApplication } from '@/types/window';
@@ -18,6 +18,37 @@ export interface GuiEvent {
 		username?: string;
 		timestamp?: number;
 	};
+}
+
+/**
+ * WINDOW_CREATE 이벤트에 필요한 데이터 타입
+ */
+interface WindowCreateData {
+	windowId: string;
+	title: string;
+	x: number;
+	y: number;
+	width: number;
+	height: number;
+	zIndex: number;
+}
+
+/**
+ * WINDOW_UPDATE 이벤트의 위치 업데이트 데이터 타입
+ */
+interface PositionUpdateData {
+	windowId: string;
+	x: number;
+	y: number;
+}
+
+/**
+ * WINDOW_UPDATE 이벤트의 크기 업데이트 데이터 타입
+ */
+interface SizeUpdateData {
+	windowId: string;
+	width: number;
+	height: number;
 }
 
 /**
@@ -43,20 +74,13 @@ export function handleGuiEvent(event: GuiEvent): void {
 
 	switch (event.type) {
 		case 'WINDOW_CREATE': {
-			const { windowId, title, x, y, width, height, zIndex } = event.data;
-			if (
-				!windowId ||
-				!title ||
-				x === undefined ||
-				y === undefined ||
-				width === undefined ||
-				height === undefined ||
-				zIndex === undefined
-			) {
+			const data = event.data;
+			if (!isValidCreateData(data)) {
 				console.error('WINDOW_CREATE 이벤트 데이터 부족', event.data);
 				return;
 			}
 
+			const { windowId, title, x, y, width, height, zIndex } = data;
 			const contentComponent = getContentComponent(title);
 
 			createWindow(windowId, title, x, y, contentComponent, width, height, zIndex);
@@ -64,22 +88,20 @@ export function handleGuiEvent(event: GuiEvent): void {
 		}
 
 		case 'WINDOW_UPDATE': {
-			const { windowId, x, y, width, height, zIndex } = event.data;
-			if (!windowId) {
+			const data = event.data;
+			if (!data.windowId) {
 				console.error('WINDOW_UPDATE 이벤트 데이터 부족', event.data);
 				return;
 			}
 
-			if (x !== undefined && y !== undefined) {
-				moveWindow(windowId, x, y);
+			if (isPositionUpdate(data)) {
+				moveWindow(data.windowId, data.x, data.y);
 			}
-
-			if (width !== undefined && height !== undefined) {
-				resizeWindow(windowId, width, height);
+			if (isSizeUpdate(data)) {
+				resizeWindow(data.windowId, data.width, data.height);
 			}
-
-			if (zIndex !== undefined) {
-				focusWindow(windowId);
+			if (isZIndexUpdate(data)) {
+				focusWindow(data.windowId);
 			}
 			break;
 		}
@@ -111,4 +133,41 @@ export function handleGuiEvent(event: GuiEvent): void {
 		}
 	}
 }
+
+/**
+ * WINDOW_CREATE 이벤트 데이터 유효성 검사 타입 가드
+ */
+const isValidCreateData = (data: GuiEvent['data']): data is WindowCreateData => {
+	const { windowId, title, x, y, width, height, zIndex } = data;
+	return (
+		Boolean(windowId) &&
+		Boolean(title) &&
+		x !== undefined &&
+		y !== undefined &&
+		width !== undefined &&
+		height !== undefined &&
+		zIndex !== undefined
+	);
+};
+
+/**
+ * 위치 업데이트 데이터 유효성 검사 타입 가드
+ */
+const isPositionUpdate = (data: GuiEvent['data']): data is PositionUpdateData => {
+	return Boolean(data.windowId) && data.x !== undefined && data.y !== undefined;
+};
+
+/**
+ * 크기 업데이트 데이터 유효성 검사 타입 가드
+ */
+const isSizeUpdate = (data: GuiEvent['data']): data is SizeUpdateData => {
+	return Boolean(data.windowId) && data.width !== undefined && data.height !== undefined;
+};
+
+/**
+ * zIndex 업데이트 데이터 유효성 검사
+ */
+const isZIndexUpdate = (data: GuiEvent['data']): boolean => {
+	return Boolean(data.windowId) && data.zIndex !== undefined;
+};
 ```
