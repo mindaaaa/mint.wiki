@@ -98,9 +98,9 @@
 ### 참고 문서
 
 - **[Getting Started](https://github.com/mindaaaa/mint/wiki/Getting-Started)** - 설치 및 첫 코드
+- **[Web Playground Guide](https://github.com/mindaaaa/mint/wiki/Web-Playground-Guide)** - 온라인 playground
 - **[Development](https://github.com/mindaaaa/mint/wiki/Development)** - 개발 관련 정보
 - **[Dev Log](https://github.com/mindaaaa/mint/wiki/Dev-Log)** - 개발 과정 기록
-- **[Lab](https://github.com/mindaaaa/mint/wiki/Lab)** - 실험적 기능
 
 ---
 
